@@ -10,9 +10,19 @@ version: v1.25.0
 
 # ignores vulnerabilities until expiry date; change duration by modifying expiry date
 ignore:
-  SNYK-JS-FASTXMLPARSER-7573289:
+  SNYK-JS-MYSQL2-19498545:
     - '*':
         reason: Remediation not yet available
-        expires: 2025-03-30T09:01:15.119Z
-        created: 2023-12-15T00:00:00.000Z
+        expires: 2027-01-04T00:00:00.000Z
+        created: 2026-12-04T00:00:00.000Z
+  SNYK-JS-MYSQL2-19512510:
+    - '*':
+        reason: Remediation not yet available
+        expires: 2027-01-04T00:00:00.000Z
+        created: 2026-12-04T00:00:00.000Z
+  SNYK-JS-MYSQL2-23188839:
+    - '*':
+        reason: Remediation not yet available
+        expires: 2027-01-04T00:00:00.000Z
+        created: 2026-12-04T00:00:00.000Z
 patch: {}

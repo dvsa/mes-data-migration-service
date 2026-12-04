@@ -40,6 +40,7 @@
   "devDependencies": {
     "@cucumber/cucumber": "^10.0.1",
     "@types/aws-lambda": "^8.10.126",
+    "snyk": "^1.1253.0",
     "@types/chai": "^4.3.10",
     "@types/jasmine": "^5.1.2",
     "@types/luxon": "^3.3.4",
